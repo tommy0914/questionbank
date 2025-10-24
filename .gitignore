@@ -7,8 +7,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Env files
-.env
-**/.env
 *.env.local
 *.env.*.local
 
@@ -38,3 +36,4 @@ backend-bank/backend-bank/
 .DS_Store
 Thumbs.db
 
+config.bat

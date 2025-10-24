@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "backend-bank/bankServer.js",
   "scripts": {
-    "start": "node backend-bank/bankServer.js",
+    "start": "node init && node backend-bank/bankServer.js",
     "seed-admin": "node backend-bank/scripts/seedAdmin.js"
   },
   "keywords": [],
